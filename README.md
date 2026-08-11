@@ -1,3 +1,5 @@
+
+
 # Description
 Real-time recommender system for marketplace or any other media platform.
 
@@ -66,12 +68,12 @@ Both steps are sequenced linearly in the following step-by-step guide:
 
 1. Change Kafka connection info in `resources`
 2. Change Zookeeper, Cassandra and Recommender server hosts in `config.Config`
-2. Run `assembly` in `sbt` to create a fat jar (if you want to skip tests, run `sbt 'set test in assembly := {}' assembly`)
-3. Submit Storm topology by running `$STORM_HOME/bin/storm jar target/recommender-processor-assembly-1.0.jar storm.Topology` command in Terminal
-4. Create Docker container by running `./init build` command in Terminal (optionally, use `-t` for tagging your image, default is `product_recommender`)
-5. Run Docker container by running `./init run` command in Terminal (optionally, use `-p` for specifying port and `-n` for naming you container, defaults are `8090` and `product_recommender`)
-6. To stop Docker container run `./init stop -n product_recommender`(or some other name you specified when running) command in Terminal
-7. To remove Docker container run `./init rm -n product_recommender`(or some other name you specified when running) command in Terminal
+3. Run `assembly` in `sbt` to create a fat jar (if you want to skip tests, run `sbt 'set test in assembly := {}' assembly`)
+4. Submit Storm topology by running `$STORM_HOME/bin/storm jar target/recommender-processor-assembly-1.0.jar storm.Topology` command in Terminal
+5. Create Docker container by running `./init build` command in Terminal (optionally, use `-t` for tagging your image, default is `product_recommender`)
+6. Run Docker container by running `./init run` command in Terminal (optionally, use `-p` for specifying port and `-n` for naming you container, defaults are `8090` and `product_recommender`)
+7. To stop Docker container run `./init stop -n product_recommender`(or some other name you specified when running) command in Terminal
+8. To remove Docker container run `./init rm -n product_recommender`(or some other name you specified when running) command in Terminal
 
 # How to use
 ## Receiving events
